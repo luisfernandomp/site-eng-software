@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessa Aí - Engenharia de Software</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1>Acessa Aí</h1>
+        </div>
+        <nav class="sidebar-nav">
+            <button class="nav-item active" data-section="classes">
+                Diagrama de Classes Refinado
+            </button>
+            <button class="nav-item" data-section="componentes">
+                Diagrama de Componentes
+            </button>
+            <button class="nav-item" data-section="sequencia">
+                Diagramas de Sequência
+            </button>
+            <button class="nav-item" data-section="atividades">
+                Diagrama de Atividades
+            </button>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <div class="content-wrapper">
+            <!-- Diagrama de Classes -->
+            <section id="classes" class="section active">
+                <header class="section-header">
+                    <h2>Diagrama de Classes</h2>
+                </header>
+                <div class="section-description">
+                    <p>Os diagramas foram separados por contexto para melhor visualização. Como também, classes que estendem seu comportamento (genéricas) ou são reutilizadas muitas vezes foram colocadas somente em um diagrama, pode-se considerar que se repetem nos demais, porém por questão de facilidade de leitura optou-se por omiti-los.</p>
+                </div>
+                <div class="diagrams-container">
+                    <div class="diagram-item">
+                        <img src="images/diagramas-classes/autenticação.svg" alt="Diagrama de Classes - Autenticação" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <img src="images/diagramas-classes/avaliacao.svg" alt="Diagrama de Classes - Avaliação" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <img src="images/diagramas-classes/estabelecimento.svg" alt="Diagrama de Classes - Estabelecimento" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <img src="images/diagramas-classes/recursos_acessibilidade.svg" alt="Diagrama de Classes - Recursos de Acessibilidade" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <img src="images/diagramas-classes/usuario.svg" alt="Diagrama de Classes - Usuário" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Diagrama de Componentes -->
+            <section id="componentes" class="section">
+                <header class="section-header">
+                    <h2>Diagrama de Componentes</h2>
+                </header>
+                <div class="diagrams-container">
+                    <div class="diagram-item">
+                        <img src="images/diagramas-componentes/diagrama_componentes.svg" alt="Diagrama de Componentes" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Diagramas de Sequência -->
+            <section id="sequencia" class="section">
+                <header class="section-header">
+                    <h2>Diagramas de Sequência</h2>
+                </header>
+                <div class="diagrams-container">
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Login</h3>
+                        <img src="images/diagramas-sequencias/diagrama-sequencia-login.svg" alt="Diagrama de Sequência - Login" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Criar Avaliação</h3>
+                        <img src="images/diagramas-sequencias/diagrama-sequencia-criar-avaliacao.svg" alt="Diagrama de Sequência - Criar Avaliação" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Filtrar Estabelecimento</h3>
+                        <img src="images/diagramas-sequencias/diagrama-sequencia-filtros.svg" alt="Diagrama de Sequência - Filtrar Estabelecimento" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Criar Estabelecimento</h3>
+                        <img src="images/diagramas-sequencias/diagrama-sequencia-criar-estabelecimento.svg" alt="Diagrama de Sequência - Criar Estabelecimento" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Diagrama de Atividades -->
+            <section id="atividades" class="section">
+                <header class="section-header">
+                    <h2>Diagrama de Atividades</h2>
+                </header>
+                <div class="diagrams-container">
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Criar Avaliação</h3>
+                        <img src="images/diagramas-atividades/diagrama-atividade-criar-avaliacao.svg" alt="Diagrama de Atividades - Criar Avaliação" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Criar Estabelecimento</h3>
+                        <img src="images/diagramas-atividades/diagrama-atividade-criar-estabelecimento.svg" alt="Diagrama de Atividades - Criar Estabelecimento" loading="lazy">
+                    </div>
+                    <div class="diagram-item">
+                        <h3 class="diagram-title">Filtrar Estabelecimento</h3>
+                        <img src="images/diagramas-atividades/diagrama-atividade-filtros.svg" alt="Diagrama de Atividades - Filtrar Estabelecimento" loading="lazy">
+                    </div>
+                </div>
+            </section>
+        </div>
+        <footer class="site-footer">
+            <p>Laboratório de Engenharia de Software - Thiago Traue</p>
+            <p>Luis Fernando</p>
+            <p>Faculdade de Computação e Informática Mackenzie</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
